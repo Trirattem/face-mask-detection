@@ -1,0 +1,6 @@
+train: D:/66160037/face_mask_test/dataset/images
+val: D:/66160037/face_mask_test/dataset/images
+
+nc: 2
+names: ['mask', 'no_mask']
+# YOLOv5 🚀 by Ultralytics, GPL-3.0 license
